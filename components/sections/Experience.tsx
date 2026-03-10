@@ -186,7 +186,7 @@ export default function Experience() {
           <Button
             variant="primary"
             size="lg"
-            onClick={() => window.open('/resume.pdf', '_blank')}
+            onClick={() => window.open('/Saad_Amjad_Resume.pdf', '_blank')}
           >
             <Download size={20} className="mr-2" />
             Download Full Resume

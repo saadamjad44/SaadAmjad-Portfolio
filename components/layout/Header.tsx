@@ -71,7 +71,7 @@ export default function Header() {
             <Button
               variant="primary"
               size="sm"
-              onClick={() => window.open('/resume.pdf', '_blank')}
+              onClick={() => window.open('/Saad_Amjad_Resume.pdf', '_blank')}
             >
               Download Resume
             </Button>

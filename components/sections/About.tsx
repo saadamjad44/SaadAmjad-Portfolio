@@ -46,10 +46,10 @@ export default function About() {
             <div className="relative w-full aspect-square max-w-md mx-auto rounded-3xl overflow-hidden shadow-2xl">
               <div className="absolute inset-0 bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 opacity-20 group-hover:opacity-30 transition-opacity duration-500"></div>
               <Image
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=800&fit=crop"
+                src="/SAADAMJAD.jpeg"
                 alt="Saad Amjad - Professional Developer"
                 fill
-                className="object-cover group-hover:scale-110 transition-transform duration-500"
+                className="object-cover object-top group-hover:scale-110 transition-transform duration-500"
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
             </div>

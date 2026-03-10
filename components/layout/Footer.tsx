@@ -42,17 +42,6 @@ export default function Footer() {
           {/* Copyright */}
           <div className="text-center text-slate-400 text-sm">
             <p className="font-medium">© {currentYear} Saad Amjad. All rights reserved.</p>
-            <p className="mt-2">
-              Photos by various photographers on{' '}
-              <a
-                href="https://unsplash.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-indigo-400 hover:text-indigo-300 transition-colors hover:underline"
-              >
-                Unsplash
-              </a>
-            </p>
           </div>
         </div>
       </div>
