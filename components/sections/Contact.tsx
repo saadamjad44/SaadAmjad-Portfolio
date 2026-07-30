@@ -6,7 +6,7 @@ import { useRef, useState } from 'react'
 import Input from '@/components/ui/Input'
 import Textarea from '@/components/ui/Textarea'
 import Button from '@/components/ui/Button'
-import { Github, Linkedin, Twitter, Mail, Send } from 'lucide-react'
+import { Github, Linkedin, Mail, Send } from 'lucide-react'
 import emailjs from '@emailjs/browser'
 
 export default function Contact() {
@@ -28,7 +28,6 @@ export default function Contact() {
   const socialLinks = [
     { icon: Github, href: 'https://github.com/saadamjad44', label: 'GitHub', color: 'hover:text-slate-900 hover:scale-125' },
     { icon: Linkedin, href: 'https://www.linkedin.com/in/saad-amjad-5922b63a9/', label: 'LinkedIn', color: 'hover:text-blue-600 hover:scale-125' },
-    { icon: Twitter, href: 'https://twitter.com/saadamjad', label: 'Twitter', color: 'hover:text-sky-500 hover:scale-125' },
     { icon: Mail, href: 'mailto:saadamjad.mah@gmail.com', label: 'Email', color: 'hover:text-red-500 hover:scale-125' },
   ]
 
@@ -120,9 +119,8 @@ export default function Contact() {
   return (
     <section id="contact" className="py-20 md:py-32 bg-white relative overflow-hidden" ref={ref}>
       {/* Background Pattern */}
-      <div className="absolute inset-0 opacity-5">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-full filter blur-3xl"></div>
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full filter blur-3xl"></div>
+      <div className="absolute inset-0 opacity-[0.03]">
+        <div className="absolute top-0 right-0 w-96 h-96 bg-slate-900 rounded-full filter blur-3xl"></div>
       </div>
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -133,10 +131,10 @@ export default function Contact() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 bg-clip-text text-transparent mb-4">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-slate-900 mb-4">
             Let&apos;s Work Together
           </h2>
-          <div className="w-24 h-1.5 bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 mx-auto mb-8 rounded-full" />
+          <div className="w-24 h-1.5 bg-blue-600 mx-auto mb-8 rounded-full" />
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
             Have a project in mind? Let&apos;s discuss how I can help bring your ideas to life.
           </p>
@@ -231,7 +229,7 @@ export default function Contact() {
               <motion.div
                 initial={{ opacity: 0, y: -10 }}
                 animate={{ opacity: 1, y: 0 }}
-                className="bg-gradient-to-r from-red-50 to-pink-50 border-2 border-red-200 text-red-800 px-6 py-4 rounded-xl font-medium"
+                className="bg-red-50 border-2 border-red-200 text-red-800 px-6 py-4 rounded-xl font-medium"
               >
                 ✗ Something went wrong. Please try again or email me directly.
               </motion.div>
@@ -264,7 +262,7 @@ export default function Contact() {
               })}
             </div>
             <p className="text-slate-600">
-              <a href="mailto:saadamjad.mah@gmail.com" className="text-indigo-600 hover:text-purple-600 font-semibold hover:underline transition-colors">
+              <a href="mailto:saadamjad.mah@gmail.com" className="text-blue-600 hover:text-blue-700 font-semibold hover:underline transition-colors">
                 saadamjad.mah@gmail.com
               </a>
             </p>

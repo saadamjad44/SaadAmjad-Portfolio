@@ -5,13 +5,13 @@ import { useInView } from 'framer-motion'
 import { useRef } from 'react'
 import Image from 'next/image'
 import Card from '@/components/ui/Card'
-import { Award, Briefcase, Code, Users } from 'lucide-react'
+import { Award, Sparkles, Code, GraduationCap } from 'lucide-react'
 
 const stats = [
-  { icon: Briefcase, label: 'Years Experience', value: '5+' },
-  { icon: Code, label: 'Projects Completed', value: '50+' },
-  { icon: Award, label: 'Technologies', value: '20+' },
-  { icon: Users, label: 'Happy Clients', value: '30+' },
+  { icon: Code, label: 'Projects Built', value: '4+' },
+  { icon: Award, label: 'Certifications', value: '2' },
+  { icon: Sparkles, label: 'Technologies', value: '10+' },
+  { icon: GraduationCap, label: 'Currently Learning', value: 'AI Agents' },
 ]
 
 export default function About() {
@@ -28,10 +28,10 @@ export default function About() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 bg-clip-text text-transparent mb-4">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-slate-900 mb-4">
             About Me
           </h2>
-          <div className="w-24 h-1.5 bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 mx-auto rounded-full" />
+          <div className="w-24 h-1.5 bg-blue-600 mx-auto rounded-full" />
         </motion.div>
 
         {/* Content Grid */}
@@ -44,7 +44,7 @@ export default function About() {
             className="relative group"
           >
             <div className="relative w-full aspect-square max-w-md mx-auto rounded-3xl overflow-hidden shadow-2xl">
-              <div className="absolute inset-0 bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 opacity-20 group-hover:opacity-30 transition-opacity duration-500"></div>
+              <div className="absolute inset-0 bg-slate-900 opacity-10 group-hover:opacity-0 transition-opacity duration-500"></div>
               <Image
                 src="/SAADAMJAD.jpeg"
                 alt="Saad Amjad - Professional Developer"
@@ -63,25 +63,24 @@ export default function About() {
             className="space-y-6"
           >
             <p className="text-lg text-slate-700 leading-relaxed">
-              I&apos;m a passionate full-stack developer with over 5 years of experience building
-              modern web applications. My journey into development started with a curiosity about
-              how things work on the web, and it quickly evolved into a career I truly love.
+              I&apos;m a full-stack developer with a focus on React.js and Node.js. My journey
+              into development started with a curiosity about how things work on the web, and
+              it's grown into a genuine passion for building complete, working products.
             </p>
             <p className="text-lg text-slate-700 leading-relaxed">
-              I specialize in creating scalable, user-centric applications using cutting-edge
-              technologies like React, Next.js, Node.js, and TypeScript. My approach combines
-              technical excellence with creative problem-solving to deliver solutions that not
-              only work flawlessly but also provide exceptional user experiences.
+              I&apos;ve built projects ranging from a full-stack e-commerce platform to an
+              AI-powered repository analyzer, and I completed a Web Designing course at Marwa
+              IT College as well as a Prompt &amp; Context Engineering program with the
+              Presidential Initiative for AI &amp; Computing.
             </p>
             <p className="text-lg text-slate-700 leading-relaxed">
-              What drives me is the opportunity to turn complex challenges into elegant solutions.
-              Whether it&apos;s architecting a new feature, optimizing performance, or mentoring
-              junior developers, I&apos;m committed to continuous learning and pushing the
-              boundaries of what&apos;s possible.
+              Right now I&apos;m deepening my skills in AI tool integration, including
+              agent-based development with the Claude Agent SDK, while continuing to build and
+              ship full-stack projects.
             </p>
             <p className="text-lg text-slate-700 leading-relaxed">
-              When I&apos;m not coding, you&apos;ll find me exploring new technologies, contributing
-              to open-source projects, or sharing knowledge with the developer community.
+              I&apos;m actively looking for freelance and remote opportunities where I can
+              contribute, learn fast, and grow as a developer.
             </p>
           </motion.div>
         </div>
@@ -98,11 +97,11 @@ export default function About() {
             return (
               <Card key={index} hover className="text-center">
                 <div className="flex justify-center mb-4">
-                  <div className="w-16 h-16 bg-gradient-to-br from-indigo-100 to-purple-100 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                    <Icon className="text-indigo-600" size={32} strokeWidth={2.5} />
+                  <div className="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                    <Icon className="text-blue-600" size={32} strokeWidth={2.5} />
                   </div>
                 </div>
-                <h3 className="text-3xl font-heading font-bold bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent mb-2">
+                <h3 className="text-3xl font-heading font-bold text-slate-900 mb-2">
                   {stat.value}
                 </h3>
                 <p className="text-slate-600 text-sm font-medium">{stat.label}</p>

@@ -1,4 +1,4 @@
-import { Github, Linkedin, Twitter, Mail } from 'lucide-react'
+import { Github, Linkedin, Mail } from 'lucide-react'
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
@@ -6,16 +6,14 @@ export default function Footer() {
   const socialLinks = [
     { icon: Github, href: 'https://github.com/saadamjad44', label: 'GitHub' },
     { icon: Linkedin, href: 'https://www.linkedin.com/in/saad-amjad-5922b63a9/', label: 'LinkedIn' },
-    { icon: Twitter, href: 'https://twitter.com/saadamjad', label: 'Twitter' },
     { icon: Mail, href: 'mailto:saadamjad.mah@gmail.com', label: 'Email' },
   ]
 
   return (
     <footer className="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white py-12 relative overflow-hidden">
       {/* Background Pattern */}
-      <div className="absolute inset-0 opacity-5">
-        <div className="absolute top-0 left-0 w-96 h-96 bg-indigo-500 rounded-full filter blur-3xl"></div>
-        <div className="absolute bottom-0 right-0 w-96 h-96 bg-purple-500 rounded-full filter blur-3xl"></div>
+      <div className="absolute inset-0 opacity-[0.06]">
+        <div className="absolute top-0 left-0 w-96 h-96 bg-blue-500 rounded-full filter blur-3xl"></div>
       </div>
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">

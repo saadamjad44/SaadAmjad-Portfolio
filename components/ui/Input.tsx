@@ -14,7 +14,7 @@ export default function Input({ label, error, className = '', ...props }: InputP
         </label>
       )}
       <input
-        className={`w-full px-4 py-3.5 border-2 border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all duration-300 hover:border-indigo-300 bg-white ${error ? 'border-red-400 focus:ring-red-500' : ''} ${className}`}
+        className={`w-full px-4 py-3.5 border-2 border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-slate-900 focus:border-transparent transition-all duration-300 hover:border-slate-300 bg-white ${error ? 'border-red-400 focus:ring-red-500' : ''} ${className}`}
         {...props}
       />
       {error && (

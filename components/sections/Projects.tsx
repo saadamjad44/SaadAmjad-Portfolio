@@ -10,7 +10,7 @@ import Button from '@/components/ui/Button'
 import { ExternalLink, Github } from 'lucide-react'
 import { projects } from '@/lib/data'
 
-const categories = ['All', 'Web Apps', 'Mobile', 'Full-Stack']
+const categories = ['All', 'Full-Stack', 'Web Apps']
 
 export default function Projects() {
   const ref = useRef(null)
@@ -22,7 +22,7 @@ export default function Projects() {
     : projects.filter(project => project.category === activeCategory)
 
   return (
-    <section id="projects" className="py-20 md:py-32 bg-gradient-to-br from-slate-50 to-indigo-50" ref={ref}>
+    <section id="projects" className="py-20 md:py-32 bg-gradient-to-br bg-slate-50" ref={ref}>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <motion.div
@@ -31,12 +31,12 @@ export default function Projects() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 bg-clip-text text-transparent mb-4">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-slate-900 mb-4">
             Featured Projects
           </h2>
-          <div className="w-24 h-1.5 bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 mx-auto mb-8 rounded-full" />
+          <div className="w-24 h-1.5 bg-blue-600 mx-auto mb-8 rounded-full" />
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            A showcase of my recent work, featuring full-stack applications, web apps, and mobile solutions.
+            A showcase of the projects I&apos;ve built while learning and growing as a full-stack developer.
           </p>
         </motion.div>
 
@@ -53,7 +53,7 @@ export default function Projects() {
               onClick={() => setActiveCategory(category)}
               className={`px-6 py-3 rounded-xl font-semibold transition-all duration-300 ${
                 activeCategory === category
-                  ? 'bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-white shadow-lg scale-105 hover:shadow-xl'
+                  ? 'bg-slate-900 text-white shadow-lg scale-105 hover:shadow-xl'
                   : 'bg-white text-slate-700 hover:bg-slate-100 shadow-md hover:shadow-lg hover:scale-105'
               }`}
             >
@@ -91,7 +91,7 @@ export default function Projects() {
 
                 {/* Project Info */}
                 <div className="flex-1 flex flex-col">
-                  <h3 className="text-xl font-heading font-bold text-slate-800 mb-2 group-hover:text-indigo-600 transition-colors">
+                  <h3 className="text-xl font-heading font-bold text-slate-800 mb-2 group-hover:text-blue-600 transition-colors">
                     {project.title}
                   </h3>
                   <p className="text-slate-600 mb-4 flex-1">

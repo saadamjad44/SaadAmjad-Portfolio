@@ -9,7 +9,7 @@ interface BadgeProps {
 export default function Badge({ children, variant = 'default', className = '' }: BadgeProps) {
   const variants = {
     default: 'bg-slate-100 text-slate-700 hover:bg-slate-200',
-    accent: 'bg-gradient-to-r from-indigo-100 to-purple-100 text-indigo-700 hover:from-indigo-200 hover:to-purple-200'
+    accent: 'bg-blue-50 text-blue-700 hover:bg-blue-100'
   }
 
   return (

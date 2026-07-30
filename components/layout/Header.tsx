@@ -8,7 +8,7 @@ const navItems = [
   { label: 'About', href: '#about' },
   { label: 'Projects', href: '#projects' },
   { label: 'Skills', href: '#skills' },
-  { label: 'Experience', href: '#experience' },
+  { label: 'Education', href: '#experience' },
   { label: 'Contact', href: '#contact' },
 ]
 
@@ -47,7 +47,7 @@ export default function Header() {
               e.preventDefault()
               window.scrollTo({ top: 0, behavior: 'smooth' })
             }}
-            className="text-xl md:text-2xl font-heading font-bold bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 bg-clip-text text-transparent hover:scale-105 transition-transform duration-300"
+            className="text-xl md:text-2xl font-heading font-bold text-slate-900 hover:scale-105 transition-transform duration-300"
           >
             Saad Amjad
           </a>
@@ -62,10 +62,10 @@ export default function Header() {
                   e.preventDefault()
                   scrollToSection(item.href)
                 }}
-                className="text-slate-700 hover:text-indigo-600 transition-colors font-semibold relative group"
+                className="text-slate-700 hover:text-blue-600 transition-colors font-semibold relative group"
               >
                 {item.label}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-indigo-600 to-purple-600 group-hover:w-full transition-all duration-300"></span>
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-600 group-hover:w-full transition-all duration-300"></span>
               </a>
             ))}
             <Button
@@ -79,7 +79,7 @@ export default function Header() {
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden p-2 text-slate-700 hover:text-indigo-600 transition-colors rounded-lg hover:bg-indigo-50"
+            className="md:hidden p-2 text-slate-700 hover:text-blue-600 transition-colors rounded-lg hover:bg-slate-100"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label="Toggle menu"
           >
@@ -99,7 +99,7 @@ export default function Header() {
                     e.preventDefault()
                     scrollToSection(item.href)
                   }}
-                  className="text-slate-700 hover:text-indigo-600 transition-colors font-semibold py-2 px-4 rounded-lg hover:bg-indigo-50"
+                  className="text-slate-700 hover:text-blue-600 transition-colors font-semibold py-2 px-4 rounded-lg hover:bg-slate-100"
                 >
                   {item.label}
                 </a>
@@ -107,7 +107,7 @@ export default function Header() {
               <Button
                 variant="primary"
                 size="sm"
-                onClick={() => window.open('/resume.pdf', '_blank')}
+                onClick={() => window.open('/Saad_Amjad_Resume.pdf', '_blank')}
                 className="w-full"
               >
                 Download Resume

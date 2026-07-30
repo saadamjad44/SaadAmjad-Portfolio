@@ -15,13 +15,11 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-slate-50 via-indigo-50 to-purple-50"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-slate-50 bg-white"
     >
-      {/* Animated Background Pattern */}
-      <div className="absolute inset-0 opacity-20">
-        <div className="absolute top-20 left-20 w-96 h-96 bg-gradient-to-r from-indigo-400 to-purple-400 rounded-full mix-blend-multiply filter blur-3xl animate-float" />
-        <div className="absolute top-40 right-20 w-96 h-96 bg-gradient-to-r from-purple-400 to-pink-400 rounded-full mix-blend-multiply filter blur-3xl animate-float animation-delay-2000" style={{ animationDelay: '2s' }} />
-        <div className="absolute bottom-20 left-40 w-96 h-96 bg-gradient-to-r from-pink-400 to-indigo-400 rounded-full mix-blend-multiply filter blur-3xl animate-float animation-delay-4000" style={{ animationDelay: '4s' }} />
+      {/* Subtle Background Accent */}
+      <div className="absolute inset-0 opacity-[0.04]">
+        <div className="absolute top-20 right-20 w-[32rem] h-[32rem] bg-slate-900 rounded-full filter blur-3xl animate-float" />
       </div>
 
       {/* Content */}
@@ -46,7 +44,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4, duration: 0.8 }}
-            className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-heading font-bold mb-6 bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 bg-clip-text text-transparent"
+            className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-heading font-bold mb-6 text-slate-900"
           >
             Saad Amjad
           </motion.h1>
@@ -58,7 +56,7 @@ export default function Hero() {
             transition={{ delay: 0.6, duration: 0.8 }}
             className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-slate-800 mb-6"
           >
-            Full-Stack Developer & Creative Problem Solver
+            Full-Stack Developer | MERN Stack
           </motion.h2>
 
           {/* Subheadline */}
@@ -68,8 +66,8 @@ export default function Hero() {
             transition={{ delay: 0.8, duration: 0.8 }}
             className="text-base sm:text-lg md:text-xl text-slate-600 max-w-3xl mx-auto mb-12 leading-relaxed"
           >
-            I craft elegant, scalable web solutions that bridge creativity and technology.
-            Passionate about building exceptional digital experiences that make a difference.
+            I build clean, functional web applications with React and Node.js — and I&apos;m
+            currently exploring AI agent development. Open to freelance and remote work.
           </motion.p>
 
           {/* CTA Buttons */}
@@ -106,7 +104,7 @@ export default function Hero() {
           <motion.div
             animate={{ y: [0, 10, 0] }}
             transition={{ repeat: Infinity, duration: 1.5 }}
-            className="cursor-pointer text-indigo-600 hover:text-purple-600 transition-colors"
+            className="cursor-pointer text-blue-600 hover:text-blue-700 transition-colors"
             onClick={() => scrollToSection('#about')}
           >
             <ChevronDown size={36} strokeWidth={2.5} />
